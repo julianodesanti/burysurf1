@@ -5666,7 +5666,7 @@
 	}
 	#logo img {
 		position: relative;
-		width: clamp(400px, 35vw, 300px);
+		width: clamp(350px, 35vw, 250px);
 	}
 	#lema {
 		position: absolute;
