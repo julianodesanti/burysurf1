@@ -1135,7 +1135,7 @@
 	}
 	#lema {
 		position: absolute;
-		width: 35%;
+		width: 45%;
 		top: 90%;
 		left: 50%;
 		transform: translate(-50%,-50%);
@@ -1145,7 +1145,7 @@
 		text-align: center;
 		font-family: papyrus;
 		font-weight: bold;
-		font-size: 4px;
+		font-size: 5px;
 		padding: 5px;
 	}
 	#lema span {
