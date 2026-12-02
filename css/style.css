@@ -3807,7 +3807,7 @@
 	#logo img {
 		display: block;
 		margin: auto;
-		width: clamp(400px, 30vw, 300px);
+		width: clamp(400px, 40vw, 300px);
 	}
 	#lema {
 		position: absolute;
