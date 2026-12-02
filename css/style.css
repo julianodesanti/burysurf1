@@ -4255,7 +4255,7 @@
 	#logo img {
 		display: block;
 		margin: auto;
-		width: clamp(550px, 45vw, 450px);
+		width: clamp(650px, 55vw, 550px);
 	}
 	#lema {
 		position: absolute;
@@ -4608,7 +4608,7 @@
 	#logo img {
 		display: block;
 		margin: auto;
-		width: clamp(550px, 45vw, 450px);
+		width: clamp(650px, 55vw, 550px);
 	}
 	#lema {
 		position: absolute;
