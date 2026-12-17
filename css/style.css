@@ -6394,7 +6394,7 @@
 	}
 	#contatos:hover {
 		display: flex;
-		width: 11vw;
+		width: 20vw;
 		height: 2vw;
 		justify-content: center;
 		justify-items: center;
@@ -6832,7 +6832,7 @@
 	}
 	#contatos:hover {
 		display: flex;
-		width: 11vw;
+		width: 20vw;
 		height: 2vw;
 		justify-content: center;
 		justify-items: center;
@@ -6991,7 +6991,7 @@
 		height: auto; 
 	}
 }
-@media screen and (min-width: 9999999px) {
+@media screen and (min-width: 3141592.653589793px) {
 	* {
 		box-sizing: border-box;
 		margin: 0;
@@ -7269,7 +7269,7 @@
 	}
 	#contatos:hover {
 		display: flex;
-		width: 10vw;
+		width: 20vw;
 		height: 2vw;
 		justify-content: center;
 		justify-items: center;
